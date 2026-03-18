@@ -1,0 +1,19 @@
+.title {
+  color: blue;
+  background-color: bisque;
+  text-align: center;
+}
+#image {
+  width: 350px;
+}
+.hacker {
+  color: red;
+}
+.hakkerlik {
+  color: rgb(7, 241, 70);
+  background-color: darkcyan;
+}
+.usullar {
+  color: brown;
+  background-color: aqua;
+}
